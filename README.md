@@ -2,6 +2,28 @@
 
 This is a docker-compose setup for a few services I use on my homelab machine.
 
+## Getting Started
+
+**New to this setup?** Check out the [Local Setup Guide](LOCAL_SETUP.md) for comprehensive instructions on:
+- Prerequisites and installation
+- Environment configuration
+- Starting and managing services
+- Troubleshooting common issues
+
+## Quick Start
+
+```bash
+# Create required networks
+docker network create frontend
+docker network create backend
+
+# Start a specific service
+make start-<service-name>
+
+# Start all services
+make start-all
+```
+
 ## Tips & Tricks
 
 ### Migrate from named to bind volume
